@@ -2,6 +2,7 @@
 
 
 
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -36,15 +37,15 @@
         }
 
         body {
-            max-width: 750px;
-            margin: 0 auto;
-            padding: 50px 30px;
+            max-width: 1200px;
+            margin: 0 6%;
+            padding: 45px 0;
 
             color: var(--text);
 
             font-family: "Computer Modern Serif", serif;
-            font-size: 17px;
-            line-height: 1.7;
+            font-size: 21px;
+            line-height: 1.65;
         }
 
         /* Header */
@@ -55,7 +56,7 @@
 
         h1 {
             margin: 0 0 12px;
-            font-size: 34px;
+            font-size: 42px;
             font-weight: normal;
             line-height: 1.2;
             color: var(--heading);
@@ -63,7 +64,7 @@
 
         .subtitle {
             margin: 0 0 18px;
-            font-size: 15px;
+            font-size: 18px;
             color: var(--muted);
         }
 
@@ -72,7 +73,7 @@
         nav {
             display: flex;
             flex-wrap: wrap;
-            gap: 22px;
+            gap: 28px;
             padding: 10px 0 18px;
             border-bottom: 1px solid var(--border);
         }
@@ -92,13 +93,13 @@
         /* Sections */
 
         section {
-            margin: 28px 0;
+            margin: 32px 0;
             scroll-margin-top: 25px;
         }
 
         h2 {
             margin: 0 0 12px;
-            font-size: 24px;
+            font-size: 30px;
             font-weight: normal;
             color: var(--heading);
         }
@@ -110,7 +111,7 @@
         /* Lists */
 
         .entries {
-            padding-left: 21px;
+            padding-left: 25px;
             margin: 8px 0;
         }
 
@@ -118,9 +119,17 @@
             margin: 7px 0;
         }
 
+        .entries ul {
+            padding-left: 25px;
+        }
+
         .entries span,
         .muted {
             color: var(--muted);
+        }
+
+        .muted {
+            overflow-wrap: anywhere;
         }
 
         /* Footer */
@@ -129,7 +138,7 @@
             margin-top: 35px;
             padding-top: 15px;
             border-top: 1px solid var(--border);
-            font-size: 13px;
+            font-size: 15px;
             color: var(--muted);
         }
 
@@ -137,20 +146,25 @@
 
         @media (max-width: 600px) {
             body {
+                margin: 0;
                 padding: 30px 22px;
-                font-size: 16px;
+                font-size: 18px;
             }
 
             h1 {
-                font-size: 28px;
+                font-size: 32px;
             }
 
             h2 {
-                font-size: 22px;
+                font-size: 25px;
+            }
+
+            .subtitle {
+                font-size: 16px;
             }
 
             nav {
-                gap: 16px;
+                gap: 18px;
             }
         }
     </style>
