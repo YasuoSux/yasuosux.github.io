@@ -5,6 +5,7 @@
 
 
 
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -112,6 +113,37 @@
             margin: 8px 0 12px;
         }
 
+        /* Hilbert portrait */
+
+        .about-content {
+            display: flex;
+            align-items: flex-start;
+            gap: 40px;
+        }
+
+        .about-text {
+            flex: 1;
+        }
+
+        .hilbert {
+            width: 210px;
+            margin: 0;
+            flex-shrink: 0;
+        }
+
+        .hilbert img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .hilbert figcaption {
+            margin-top: 8px;
+            font-size: 13px;
+            color: var(--muted);
+            text-align: center;
+        }
+
         /* Lists */
 
         .entries {
@@ -170,6 +202,16 @@
             nav {
                 gap: 18px;
             }
+
+            .about-content {
+                flex-direction: column-reverse;
+                align-items: center;
+                gap: 20px;
+            }
+
+            .hilbert {
+                width: 160px;
+            }
         }
     </style>
 
@@ -195,6 +237,7 @@
         <nav aria-label="Main navigation">
             <a href="#about">Home</a>
             <a href="#notes">Notes</a>
+            <a href="#teaching">Teaching</a>
             <a href="#cv">CV</a>
             <a href="#contact">Contact</a>
         </nav>
@@ -207,17 +250,35 @@
 
             <h2>About</h2>
 
-            <p>
-                I am an undergraduate mathematics student at the
-                Universidade Federal do Acre (UFAC).
-                My main mathematical interests are analysis,
-                measure theory, and ordinary differential equations.
-            </p>
+            <div class="about-content">
 
-            <p>
-                This website contains my mathematical notes,
-                ideas, and teaching materials.
-            </p>
+                <div class="about-text">
+
+                    <p>
+                        I am an undergraduate mathematics student at the
+                        Universidade Federal do Acre (UFAC).
+                        My main mathematical interests are analysis,
+                        measure theory, and ordinary differential equations.
+                    </p>
+
+                    <p>
+                        This website contains my mathematical notes,
+                        ideas, and teaching materials.
+                    </p>
+
+                </div>
+
+                <figure class="hilbert">
+
+                    <img src="Hilbert.jpg" alt="David Hilbert">
+
+                    <figcaption>
+                        David Hilbert (1862–1943)
+                    </figcaption>
+
+                </figure>
+
+            </div>
 
         </section>
 
@@ -236,7 +297,7 @@
                     Measure and integration
                     <span>— forthcoming</span>
                 </li>
-                
+
             </ul>
 
         </section>
@@ -253,7 +314,7 @@
             <ul class="entries">
 
                 <li>
-                    Cálculo Ingegral (Engenharia Civil)
+                    Cálculo Integral (Engenharia Civil)
 
                     <ul>
                         <li>Monitoria_1</li>
@@ -278,4 +339,3 @@
 </body>
 
 </html>
-
